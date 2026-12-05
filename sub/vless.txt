@@ -1,2 +1,2 @@
-vless://e3c3b722-1264-4cdc-a97c-b0a1bb73cd67@185.86.145.55:10455?encryption=none&extra=null&fp=chrome&mode=auto&path=%2F&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15%2DANWN%2DrM0JW10&security=reality&sid=f28145401b4f633a&sni=max%2Eru&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%3AVK%20%2301%20%C2%B7%20159ms
-vless://4a08a5da-233b-42f7-a530-b4ad3583e5ac@66.90.92.139:443?fp=chrome&mode=auto&security=tls&sni=4a08a5da%2Eferrin%2Euk&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%3ABeeline%20%2302%20%C2%B7%20231ms
+vless://e3c3b722-1264-4cdc-a97c-b0a1bb73cd67@185.86.145.55:10455?encryption=none&extra=null&fp=chrome&mode=auto&path=%2F&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15%2DANWN%2DrM0JW10&security=reality&sid=f28145401b4f633a&sni=max%2Eru&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%3AVK%20%2301%20%C2%B7%20172ms
+vless://4a08a5da-233b-42f7-a530-b4ad3583e5ac@66.90.92.139:443?fp=chrome&mode=auto&security=tls&sni=4a08a5da%2Eferrin%2Euk&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%3ABeeline%20%2302%20%C2%B7%20270ms
