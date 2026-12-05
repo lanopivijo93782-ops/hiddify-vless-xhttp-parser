@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-12-04T20:07:40Z",
-  "total": 1,
+  "generated_at": "2026-12-05T05:22:24Z",
+  "total": 2,
   "by_provider": {
+    "beeline": 1,
     "vk": 1
   }
 }
