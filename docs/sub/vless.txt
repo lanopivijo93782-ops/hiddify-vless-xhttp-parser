@@ -1,1 +1,1 @@
-vless://0762d8b1-f5b3-4637-a816-9355c040d25e@89.169.90.10:443?fp=firefox&security=tls&sni=mws%2Dnl%2Eusel%2Epro&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%3AMTS%20%2301%20%C2%B7%20143ms
+vless://0762d8b1-f5b3-4637-a816-9355c040d25e@89.169.90.10:443?fp=firefox&security=tls&sni=mws%2Dnl%2Eusel%2Epro&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%3AMTS%20%2301%20%C2%B7%20170ms
